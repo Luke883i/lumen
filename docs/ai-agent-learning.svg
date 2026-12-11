@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 720 160" role="img" aria-labelledby="title desc">
+  <title id="title">iKant / CORA - AI-agent learning experiment</title>
+  <desc id="desc">RESEARCH &amp; LEARNING ONLY. AI-agent self-production experiment. Host: ChatGPT Edu / Projects. Not production-ready, not an enterprise candidate, not certified.</desc>
+  <rect x="1" y="1" width="718" height="158" rx="13" fill="#101E32" stroke="#46637D" stroke-width="2"/>
+  <path d="M22 18h6v28h-6zM32 25h6v21h-6zM42 14h6v32h-6z" fill="#53E0C1"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="30" font-size="13" font-weight="700" letter-spacing="1.1" fill="#79E6CE">AI AGENT LEARNING LAB</text>
+    <text x="22" y="71" font-size="29" font-weight="700" fill="#F4F7FC">iKant / CORA</text>
+    <text x="237" y="69" font-size="17" fill="#E5EDF7">AI-agent self-production experiment</text>
+    <text x="22" y="94" font-size="14" fill="#B9C9DB">Host: ChatGPT Edu / Projects</text>
+    <text x="698" y="94" text-anchor="end" font-size="12" font-weight="700" fill="#79E6CE">RESEARCH &amp; LEARNING ONLY</text>
+    <rect x="22" y="108" width="676" height="36" rx="7" fill="#352A1F"/>
+    <path d="M242 116v20M493 116v20" stroke="#8A6B45"/>
+    <g fill="#FFE0B2" font-size="13" font-weight="700" text-anchor="middle">
+      <text x="132" y="130">NOT PRODUCTION-READY</text>
+      <text x="367" y="130">NOT AN ENTERPRISE CANDIDATE</text>
+      <text x="595" y="130">NOT CERTIFIED</text>
+    </g>
+  </g>
+</svg>
